@@ -1,6 +1,6 @@
 class Tofa < Formula
   desc "Offline, encrypted 2FA — CLI and TUI"
-  homepage "https://github.com/stratif-io/tofa"
+  homepage "https://tofa.stratif.io"
   version "0.13.3" # VERSION
   license "MIT"
 
