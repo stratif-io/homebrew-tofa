@@ -1,6 +1,6 @@
 cask "tofa" do
-  version "0.13.1" # VERSION
-  sha256 "40353a6bba74ac2cae3d4b7a3ea45b8ad579e45ca5ddd97424dcccedfc25fa7c" # SHA_DMG
+  version "0.13.2" # VERSION
+  sha256 "18005ffb4b4fded88fe7ad404c22527d0f96c2483d851587fa1597fd364e8850" # SHA_DMG
 
   url "https://github.com/stratif-io/tofa/releases/download/tofa-macos-v#{version}/tofa-app-#{version}.dmg"
 
