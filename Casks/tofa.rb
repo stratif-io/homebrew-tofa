@@ -6,7 +6,7 @@ cask "tofa" do
 
   name "TOFA"
   desc "Offline, encrypted 2FA menu bar app"
-  homepage "https://github.com/stratif-io/tofa"
+  homepage "https://tofa.stratif.io"
 
   app "Tofa.app"
 
